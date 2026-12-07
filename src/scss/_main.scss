@@ -18,7 +18,8 @@ main.homepage {
 
     .band-picture {
       border-radius: .5rem;
-      height: 50rem;
+      max-height: 50rem;
+      max-width: 100%;
       margin-bottom: var(--spacing);
     }
 
@@ -30,6 +31,14 @@ main.homepage {
     h2 {
       font-size: 2.2rem;
       margin-bottom: var(--spacing);
+
+      p {
+        margin-bottom: var(--spacing);
+
+        &:last-of-type {
+          margin-bottom: 0;
+        }
+      }
     }
 
     .links {

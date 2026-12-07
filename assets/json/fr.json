@@ -3,9 +3,13 @@
     "leadvocals": "Chant Principal",
     "backvocals": "Chœurs",
     "guitar": "Guitare",
+    "saxophone": "Saxophone",
+    "trumpet": "Trompette",
+    "trombone": "Trombone",
     "keyboard": "Clavier",
     "bass": "Basse",
     "doublebass": "Contrebasse",
+    "percussion": "Percussion",
     "drums": "Batterie"
   },
   "eventsLink": "Nous voir en concert",
@@ -28,10 +32,11 @@
   "since": "depuis",
   "close": "Fermer",
   "lang": {
-    "en": "🇬🇧 Anglais",
-    "fr": "🇫🇷 Français",
-    "es": "🇪🇸 Espagnol",
     "de": "🇩🇪 Allemand",
-    "it": "🇮🇹 Italien"
+    "en": "🇬🇧 Anglais",
+    "es": "🇪🇸 Espagnol",
+    "fr": "🇫🇷 Français",
+    "it": "🇮🇹 Italien",
+    "pt": "🇵🇹 Portuguais"
   }
 }

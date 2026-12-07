@@ -1,0 +1,42 @@
+{
+  "roles": {
+    "leadvocals": "Vocalista principal",
+    "backvocals": "Vocais de apoio",
+    "guitar": "Guitarra",
+    "saxophone": "Saxofone",
+    "trumpet": "Trompete",
+    "trombone": "Trombone",
+    "keyboard": "Teclado",
+    "bass": "Baixo",
+    "doublebass": "Contrabaixo",
+    "percussion": "Percussão",
+    "drums": "Bateria"
+  },
+  "eventsLink": "Veja-nos ao vivo",
+  "listenLink": "Consulte a discografia",
+  "treeLink": "Encontre-nos online",
+  "events": "Próximos eventos",
+  "pastEvents": "Eventos anteriores",
+  "works": "Peças",
+  "musicians": "Músicos",
+  "medias": "Multimédia",
+  "learnMore": "Clique para ler mais",
+  "pastMembers": "Antigos membros",
+  "listenOnline": "Ouvir online",
+  "publishedOn": "Lançado em",
+  "author": "Autor",
+  "composer": "Compositor",
+  "seeMore": "ver mais",
+  "from": "de",
+  "to": "a",
+  "since": "desde",
+  "close": "Fechar",
+  "lang": {
+    "de": "🇩🇪 Alemão",
+    "en": "🇬🇧 Inglês",
+    "es": "🇪🇸 Espanhol",
+    "fr": "🇫🇷 Francês",
+    "it": "🇮🇹 Italiano",
+    "pt": "🇵🇹 Português"
+  }
+}

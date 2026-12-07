@@ -56,4 +56,28 @@ main.events {
       }
     }
   }
+
+  footer {
+    background: linear-gradient(135deg, var(--gradientStart) 0%, var(--gradientEnd) 100%);
+    width: 100%;
+
+    .footer-content {
+      background-color: var(--color-bg-a1);
+      padding: var(--spacing-large) 0;
+      text-align: center;
+    }
+
+    a {
+      color: var(--color-txt);
+      margin-bottom: 0;
+      text-decoration: none;
+      transition: color var(--transition);
+
+      &:active,
+      &:focus,
+      &:hover {
+        color: var(--color-main);
+      }
+    }
+  }
 }

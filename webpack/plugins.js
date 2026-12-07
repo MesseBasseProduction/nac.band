@@ -18,7 +18,7 @@ const StyleLintPlugin = new _StyleLintPlugin({
 });
 
 const ESLintPlugin = new _ESLintPlugin({
-  overrideConfigFile: path.resolve(__dirname, '.eslintrc'),
+  overrideConfigFile: path.resolve(__dirname, 'eslint.config.cjs'),
   context: path.resolve(__dirname, '../src/'),
   files: '**/*.js'
 });

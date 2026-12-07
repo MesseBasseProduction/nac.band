@@ -1,652 +1,930 @@
 {
+  "type": "fallback-data",
   "name": "NAC",
+  "picture": [
+    {
+      "credit": "",
+      "image": {
+        "formats": {
+          "large": {
+            "url": "assets/img/artists/Band.webp"
+          }
+        }
+      }
+    }
+  ],
   "bio": {
-    "fr": "NAC est un groupe de Hard Rock/Rock Progressif, fondé en 1994 à Igny, France. La formation du groupe a souvent évoluée, autour de Pierrot et Elliot pour progressivement se consolider à partir de 2015. Ses éclectiques membres mettent leur interprétation au service de leur musique ; brute et sans détour.",
-    "en": "NAC is a Hard Rock/Progressive Rock band, founded in 1994 in Igny, France. Crafted around Pierrot and Elliot, the band's formation has often evolved to gradually consolidate from 2015. Its eclectic members put their interpretation at the service of their music; straightforward and raw.",
-    "es": "NAC is a Hard Rock/Progressive Rock band, founded in 1994 in Igny, France. Crafted around Pierrot and Elliot, the band's formation has often evolved to gradually consolidate from 2015. Its eclectic members put their interpretation at the service of their music; straightforward and raw.",
-    "de": "NAC is a Hard Rock/Progressive Rock band, founded in 1994 in Igny, France. Crafted around Pierrot and Elliot, the band's formation has often evolved to gradually consolidate from 2015. Its eclectic members put their interpretation at the service of their music; straightforward and raw.",
-    "it": "I NAC sono un gruppo di hard rock / rock progressivo fondato nel 1994 a Igny, in Francia. La formazione della band è spesso cambiata, ruotando attorno a Pierrot ed Eliot, per poi consolidarsi progressivamente a partire dal 2015. I suoi membri eclettici mettono la loro interpretazione al servizio della musica: grezza e diretta, senza compromessi."
+    "de": "<p>NAC ist eine Hard-Rock/Progressive-Rock-Band, die 1994 in Igny, Frankreich, gegründet wurde. Im Kern um Pierrot und Elliot aufgebaut, hat sich die Besetzung der Band im Laufe der Jahre immer wieder verändert, um sich ab 2015 allmählich zu festigen. Ihre vielseitigen Mitglieder stellen ihre individuellen Interpretationen in den Dienst ihrer Musik: direkt und roh.</p>",
+    "en": "<p>NAC is a Hard Rock/Progressive Rock band, founded in 1994 in Igny, France. Crafted around Pierrot and Elliot, the band's formation has often evolved to gradually consolidate from 2015. Its eclectic members put their interpretation at the service of their music; straightforward and raw.</p>",
+    "es": "<p>NAC es una banda de Hard Rock / Rock Progresivo fundada en 1994 en Igny, Francia. Formada en torno a Pierrot y Elliot, la composición del grupo ha evolucionado a lo largo de los años, consolidándose progresivamente a partir de 2015. Sus integrantes, de perfiles e influencias eclécticas, ponen su propia interpretación al servicio de su música: directa y cruda.</p>",
+    "fr": "<p>NAC est un groupe de Hard Rock/Rock Progressif, fondé en 1994 à Igny, France. La formation du groupe a souvent évoluée, autour de Pierrot et Elliot pour progressivement se consolider à partir de 2015. Ses éclectiques membres mettent leur interprétation au service de leur musique ; brute et sans détour.",
+    "it": "<p>I NAC sono un gruppo di hard rock / rock progressivo fondato nel 1994 a Igny, in Francia. La formazione della band è spesso cambiata, ruotando attorno a Pierrot ed Eliot, per poi consolidarsi progressivamente a partire dal 2015. I suoi membri eclettici mettono la loro interpretazione al servizio della musica: grezza e diretta, senza compromessi.</p>",
+    "pt": "<p>NAC é uma banda de Hard Rock / Rock Progressivo, fundada em 1994 em Igny, França. Formada em torno de Pierrot e Elliot, a composição da banda evoluiu ao longo dos anos, consolidando-se gradualmente a partir de 2015. Os seus membros, com influências e personalidades ecléticas, colocam a sua própria interpretação ao serviço da música: direta e crua.</p>"
   },
-  "bandPicture": "Band.webp",
   "members": [
     {
-      "fullName": "David Béché",
-      "picture": "David.webp",
-      "pictureCredit": "Raphaël Beekmann",
+      "name": "David Béché",
+      "picture": {
+        "credit": "Raphaël Beekmann",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/David.webp"
+            }
+          }
+        }
+      },
       "bio": {
-        "fr": "<p>Élecron libre de la musique, David est un chanteur, ou plus généralement un MC qui met son énergie et ses talents d'improvisateur au service de la musique qui l'appel. Guitariste, bassiste et également claviériste, rien ne résiste à ce baroudeur de mélodies, qui sans cesse renouvèle son répertoire dans un écléctisme frénétique.</p><p>Son arrivée dans le groupe en 2014, marque un tournant dans la vie du groupe ; un vent de fraicheur souffle sur NAC qui affute ses exigences ; concerts, projet d'album, répétitions assidues et nouveaux arrivants. Voila la recette que David propose, avec succès, au groupe.</p><p>Ce fier vagabond mélomane s'illustre également à l'écriture, que ce soit de la musique ou des paroles, nourrie de voyages et d'experiences quasi oniriques, qu'il dispense comme des contes et leçons.</p>",
-        "en": "<p>Free electron of music, David is a singer, or more generally an MC who puts his energy and his improvising talents at the service of the music that calls him. Guitarist, bassist and also keyboardist, nothing can resist this adventurer of melodies, who constantly renews his repertoire in a frenetic eclecticism.</p><p>His arrival in the group in 2014, marks a turning point in the life of the group ; a breath of fresh air is blowing over NAC which is honing its requirements; concerts, album project, diligent rehearsals and new arrivals. This is the recipe that David successfully offers to the group.</p><p>This proud music-loving wanderer also excels in writing, whether music or lyrics, nourished by travel and experiences. almost dreamlike, which he dispenses like tales and lessons.</p>",
         "de": "<p>Als freies Elektron der Musik ist David ein Sänger oder allgemeiner ein MC, der seine Energie und sein Improvisationstalent in den Dienst der Musik stellt, die ihn ruft. Gitarrist, Bassist und auch Keyboarder, nichts kann diesem Abenteurer der Melodien widerstehen, der sein Repertoire in einem frenetischen Eklektizismus ständig erneuert.</p><p>Sein Eintritt in die Gruppe im Jahr 2014 markiert einen Wendepunkt im Leben der Gruppe ; ein frischer Wind weht über NAC, das seine Anforderungen verfeinert; Konzerte, Albumprojekt, fleißige Proben und Neuzugänge. Dies ist das Rezept, das David der Gruppe erfolgreich anbietet.</p><p>Dieser stolze, musikbegeisterte Wanderer zeichnet sich auch durch das Schreiben aus, sei es Musik oder Texte, genährt von Reisen und Erfahrungen. Fast traumhaft, was er wie Erzählungen und Geschichten erzählt Unterricht.</p>",
+        "en": "<p>Free electron of music, David is a singer, or more generally an MC who puts his energy and his improvising talents at the service of the music that calls him. Guitarist, bassist and also keyboardist, nothing can resist this adventurer of melodies, who constantly renews his repertoire in a frenetic eclecticism.</p><p>His arrival in the group in 2014, marks a turning point in the life of the group ; a breath of fresh air is blowing over NAC which is honing its requirements; concerts, album project, diligent rehearsals and new arrivals. This is the recipe that David successfully offers to the group.</p><p>This proud music-loving wanderer also excels in writing, whether music or lyrics, nourished by travel and experiences. almost dreamlike, which he dispenses like tales and lessons.</p>",
         "es": "<p>Electrón libre en la música, David es un cantante, o más generalmente un MC que pone su energía y su talento de improvisación al servicio de la música que lo llama. Guitarrista, bajista y también teclista, nada se resiste a este aventurero de las melodías, que renueva constantemente su repertorio en un eclecticismo frenético.</p><p>Su llegada al grupo en 2014, marca un punto de inflexión en la vida del grupo. ; un viento de frescura sopla sobre NAC que está afinando sus exigencias; Conciertos, proyecto de álbum, ensayos diligentes y novedades. Ésta es la receta que David ofrece con éxito al grupo.</p><p>Este orgulloso vagabundo melómano también destaca en la escritura, ya sea música o letras, nutrida de viajes y experiencias casi oníricas, que dispensa como cuentos y lecciones.</p>",
-        "it": "<p>Électron libre della musica, David è un cantante, o più generalmente un MC che mette la sua energia e il suo talento d'improvvisatore al servizio della musica che lo chiama. Chitarrista, bassista e anche tastierista, nulla resiste a questo giramondo delle melodie, che rinnova costantemente il suo repertorio in un eclettismo frenetico.</p><p>Il suo arrivo nel gruppo nel 2014 segna una svolta nella vita della band; un vento di freschezza soffia sui NAC, che affina le proprie esigenze: concerti, progetto di album, prove assidue e nuovi arrivati. Ecco la ricetta che David propone, con successo, al gruppo.</p><p>Questo fiero vagabondo melomane si distingue anche nella scrittura, sia musicale che testuale, nutrita di viaggi ed esperienze quasi oniriche, che dispensa come racconti e lezioni.</p>"
-      }, 
-      "roles": ["leadvocals"],
+        "fr": "<p>Élecron libre de la musique, David est un chanteur, ou plus généralement un MC qui met son énergie et ses talents d'improvisateur au service de la musique qui l'appel. Guitariste, bassiste et également claviériste, rien ne résiste à ce baroudeur de mélodies, qui sans cesse renouvèle son répertoire dans un écléctisme frénétique.</p><p>Son arrivée dans le groupe en 2014, marque un tournant dans la vie du groupe ; un vent de fraicheur souffle sur NAC qui affute ses exigences ; concerts, projet d'album, répétitions assidues et nouveaux arrivants. Voila la recette que David propose, avec succès, au groupe.</p><p>Ce fier vagabond mélomane s'illustre également à l'écriture, que ce soit de la musique ou des paroles, nourrie de voyages et d'experiences quasi oniriques, qu'il dispense comme des contes et leçons.</p>",
+        "it": "<p>Électron libre della musica, David è un cantante, o più generalmente un MC che mette la sua energia e il suo talento d'improvvisatore al servizio della musica che lo chiama. Chitarrista, bassista e anche tastierista, nulla resiste a questo giramondo delle melodie, che rinnova costantemente il suo repertorio in un eclettismo frenetico.</p><p>Il suo arrivo nel gruppo nel 2014 segna una svolta nella vita della band; un vento di freschezza soffia sui NAC, che affina le proprie esigenze: concerti, progetto di album, prove assidue e nuovi arrivati. Ecco la ricetta che David propone, con successo, al gruppo.</p><p>Questo fiero vagabondo melomane si distingue anche nella scrittura, sia musicale che testuale, nutrita di viaggi ed esperienze quasi oniriche, che dispensa come racconti e lezioni.</p>",
+        "pt": "<p>Espírito livre da música, David é um cantor ou, mais geralmente, um MC que coloca a sua energia e os seus talentos de improvisador ao serviço da música que o chama. Guitarrista, baixista e também teclista, nada resiste a este aventureiro das melodias, que renova constantemente o seu repertório num ecletismo frenético.</p><p>A sua chegada à banda, em 2014, marca uma viragem na história do grupo: um sopro de frescura percorre os NAC, que elevam as suas exigências. Concertos, projeto de álbum, ensaios assíduos e novos membros. Esta é a receita que David propõe à banda, com sucesso.</p><p>Este orgulhoso vagabundo melómano também se distingue pela sua escrita, seja na composição musical ou nas letras, alimentadas por viagens e experiências quase oníricas, que partilha como contos e lições.</p>"
+      },
+      "roles": [
+        {
+          "role": "leadvocals"
+        }
+      ],
       "range": "2015-"
     }, {
-      "fullName": "Pierre Toïgo",
-      "picture": "Pierre.webp",
-      "pictureCredit": "Raphaël Beekmann",
+      "name": "Pierre Toïgo",
+      "picture": {
+        "credit": "Raphaël Beekmann",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/Pierre.webp"
+            }
+          }
+        }
+      },
       "bio": {
-        "fr": "<p>Pierre \"Pierrot\" Toïgo est, avec son acolyte Eliot, une locomotive de NAC. Membre fondateur, mais surtout noyau indiscociable qui, par delà les années, continue de tenir la barre au grè des effectifs du groupe. Naviguant depuis 1994 dans un ocean de propositions Rock, teinté d'influence Prog, Pierrot déchaine les chansons avec ses riffs endiablés, aux sons toujours plus affutés</p><p>En plus de la guitare, Pierrot à également assuré la basse, le chant principal ou les choeurs, afin de pallier le manque d'effectif. Manque d'effectif qui n'à semble t'il jamais été une contrainte à l'écriture ni à l'enregistrement, témoins de la ténacité du duo Pierrot/Eliot.</p><p>Autodidacte, Pierrot se dispense bien volontier des étiquettes. C'est lorsque l'on a rien a promettre que les propositions sont les plus sincères. Le résultat ; un son <i>hard</i> sans détour qui ne peux que saisir l'auditeur.</p>",
-        "en": "<p>Pierre \"Pierrot\" Toïgo is, with his sidekick Eliot, a locomotive of NAC. Founding member, but above all an indistinguishable core which, over the years, continues to hold the helm according to the number of members of the group. Sailing since 1994 in an ocean of Rock proposals, tinged with Prog influence, Pierrot unleashes the songs with his frenzied riffs, with ever sharper sounds</p><p>In addition to the guitar, Pierrot also plays bass, the main vocals or the choirs, in order to compensate for the lack of personnel. Lack of staff which never seems to have been a constraint on writing or recording, witnesses to the tenacity of the Pierrot/Eliot duo.</p><p>Autodidact, Pierrot willingly dispenses tags. It's when you have nothing to promise that the proposals are the most sincere. The result ; a straightforward <i>hard</i> sound that can only grip the listener.</p>",
         "de": "<p>Pierre „Pierrot“ Toïgo ist zusammen mit seinem Kumpel Eliot eine Lokomotive von NAC. Gründungsmitglied, aber vor allem ein ununterscheidbarer Kern, der im Laufe der Jahre entsprechend der Mitgliederzahl der Gruppe weiterhin das Ruder innehat. Pierrot segelt seit 1994 in einem Ozean von Rockvorschlägen mit Prog-Einflüssen und entfesselt die Songs mit seinen rasenden Riffs und immer schärferen Klängen.</p><p>Neben der Gitarre spielt Pierrot auch Bass, den Hauptgesang usw die Chöre, um den Personalmangel auszugleichen. Der Mangel an Personal, der beim Schreiben oder Aufnehmen nie ein Hindernis gewesen zu sein scheint, zeugt von der Hartnäckigkeit des Duos Pierrot/Eliot.</p><p>Pierrot ist Autodidakt und verzichtet bereitwillig auf Tags. Wenn Sie nichts zu versprechen haben, sind die Vorschläge am aufrichtigsten. Das Ergebnis; ein geradliniger <i>harter</i> Klang, der den Zuhörer nur fesseln kann.</p>",
-        "es": "<p>Pierre \"Pierrot\" Toïgo es, con su compañero Eliot, una locomotora del NAC. Miembro fundador, pero sobre todo un núcleo indistinguible que, con el paso de los años, sigue ostentando el timón según el número de integrantes del grupo. Navegando desde 1994 en un océano de propuestas Rock, teñidas de influencia Prog, Pierrot desata las canciones con sus riffs frenéticos, con sonidos cada vez más nítidos</p><p>Además de la guitarra, Pierrot también toca el bajo, la voz principal o los coros, para compensar la falta de personal. La falta de personal, que nunca parece haber sido una limitación a la hora de escribir o grabar, atestigua la tenacidad del dúo Pierrot/Eliot.</p><p>Autodidacta, Pierrot dispensa etiquetas de buena gana. Es cuando no tienes nada que prometer que las propuestas son las más sinceras. El resultado; un sonido <i>duro</i> sencillo que sólo puede atrapar al oyente.</p>",
-        "it": "<p>Pierre “Pierrot” Toïgo è, insieme al suo compagno Eliot, una vera locomotiva dei NAC. Membro fondatore, ma soprattutto nucleo indissociabile che, al di là degli anni, continua a mantenere la rotta a seconda degli organici del gruppo. Navigando dal 1994 in un oceano di proposte rock, tinte di influenze prog, Pierrot scatena le canzoni con i suoi riff indiavolati e suoni sempre più affilati.</p><p>Oltre alla chitarra, Pierrot ha anche suonato il basso, il canto principale o i cori, per sopperire alla mancanza di membri. Una mancanza che, a quanto pare, non è mai stata un ostacolo né alla scrittura né alla registrazione, testimoniando la tenacia del duo Pierrot/Eliot.</p><p>Autodidatta, Pierrot si libera volentieri delle etichette. È quando non si ha nulla da promettere che le proposte risultano più sincere. Il risultato: un suono hard diretto e senza compromessi, che non può non colpire l'ascoltatore.</p>"
+        "en": "<p>Pierre \"Pierrot\" Toïgo is, with his sidekick Eliot, a locomotive of NAC. Founding member, but above all an indistinguishable core which, over the years, continues to hold the helm according to the number of members of the group. Sailing since 1994 in an ocean of Rock proposals, tinged with Prog influence, Pierrot unleashes the songs with his frenzied riffs, with ever sharper sounds.</p><p>In addition to the guitar, Pierrot also plays bass, the main vocals or the choirs, in order to compensate for the lack of personnel. Lack of staff which never seems to have been a constraint on writing or recording, witnesses to the tenacity of the Pierrot/Eliot duo.</p><p>Autodidact, Pierrot willingly dispenses tags. It's when you have nothing to promise that the proposals are the most sincere. The result ; a straightforward <i>hard</i> sound that can only grip the listener.</p>",
+        "es": "<p>Pierre \"Pierrot\" Toïgo es, con su compañero Eliot, una locomotora del NAC. Miembro fundador, pero sobre todo un núcleo indistinguible que, con el paso de los años, sigue ostentando el timón según el número de integrantes del grupo. Navegando desde 1994 en un océano de propuestas Rock, teñidas de influencia Prog, Pierrot desata las canciones con sus riffs frenéticos, con sonidos cada vez más nítidos.</p><p>Además de la guitarra, Pierrot también toca el bajo, la voz principal o los coros, para compensar la falta de personal. La falta de personal, que nunca parece haber sido una limitación a la hora de escribir o grabar, atestigua la tenacidad del dúo Pierrot/Eliot.</p><p>Autodidacta, Pierrot dispensa etiquetas de buena gana. Es cuando no tienes nada que prometer que las propuestas son las más sinceras. El resultado; un sonido <i>duro</i> sencillo que sólo puede atrapar al oyente.</p>",
+        "fr": "<p>Pierre \"Pierrot\" Toïgo est, avec son acolyte Eliot, une locomotive de NAC. Membre fondateur, mais surtout noyau indiscociable qui, par delà les années, continue de tenir la barre au grè des effectifs du groupe. Naviguant depuis 1994 dans un ocean de propositions Rock, teinté d'influence Prog, Pierrot déchaine les chansons avec ses riffs endiablés, aux sons toujours plus affutés.</p><p>En plus de la guitare, Pierrot à également assuré la basse, le chant principal ou les choeurs, afin de pallier le manque d'effectif. Manque d'effectif qui n'à semble t'il jamais été une contrainte à l'écriture ni à l'enregistrement, témoins de la ténacité du duo Pierrot/Eliot.</p><p>Autodidacte, Pierrot se dispense bien volontier des étiquettes. C'est lorsque l'on a rien a promettre que les propositions sont les plus sincères. Le résultat ; un son <i>hard</i> sans détour qui ne peux que saisir l'auditeur.</p>",
+        "it": "<p>Pierre “Pierrot” Toïgo è, insieme al suo compagno Eliot, una vera locomotiva dei NAC. Membro fondatore, ma soprattutto nucleo indissociabile che, al di là degli anni, continua a mantenere la rotta a seconda degli organici del gruppo. Navigando dal 1994 in un oceano di proposte rock, tinte di influenze prog, Pierrot scatena le canzoni con i suoi riff indiavolati e suoni sempre più affilati.</p><p>Oltre alla chitarra, Pierrot ha anche suonato il basso, il canto principale o i cori, per sopperire alla mancanza di membri. Una mancanza che, a quanto pare, non è mai stata un ostacolo né alla scrittura né alla registrazione, testimoniando la tenacia del duo Pierrot/Eliot.</p><p>Autodidatta, Pierrot si libera volentieri delle etichette. È quando non si ha nulla da promettere che le proposte risultano più sincere. Il risultato: un suono hard diretto e senza compromessi, che non può non colpire l'ascoltatore.</p>",
+        "pt": "<p>Pierre \"Pierrot\" Toïgo é, juntamente com o seu companheiro Eliot, uma das forças motrizes dos NAC. Membro fundador, mas acima de tudo parte de um núcleo inseparável que, ao longo dos anos, continua a manter o rumo, independentemente das mudanças na formação da banda. Navegando desde 1994 por um oceano de propostas Rock, marcado por influências Prog, Pierrot dá vida às canções com os seus riffs explosivos e sonoridades cada vez mais apuradas.</p><p>Para além da guitarra, Pierrot também assumiu a baixo, a voz principal ou os coros, sempre que necessário para colmatar a falta de elementos na banda. Uma falta de efetivos que, ao que parece, nunca foi um obstáculo à composição nem às gravações, testemunhando a tenacidade da dupla Pierrot/Eliot.</p><p>Autodidata, Pierrot dispensa de bom grado os rótulos. É quando não temos nada a prometer que as propostas se tornam mais sinceras. O resultado: um som hard, direto e sem rodeios, que só pode mesmo agarrar o ouvinte.</p>"
       },
-      "roles": ["guitar"],
+      "roles": [
+        {
+          "role": "guitar"
+        }
+      ],
       "range": "1994-"
     }, {
-      "fullName": "Lionel Baudet",
-      "picture": "Lionel.webp",
-      "pictureCredit": "Raphaël Beekmann",
+      "name": "Lionel Baudet",
+      "picture": {
+        "credit": "Raphaël Beekmann",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/Lionel.webp"
+            }
+          }
+        }
+      },
       "bio": {
-        "fr": "<p>Lionel \"Eliot\" Baudet est, avec Pierrot, la pierre angulaire de NAC. Membre fondateur qui démontre par dela les années sa constance mécanique dans ses rythmiques toujours plus féroces et ses solos emprunts de psychédélisme.</p><p>En plus de la guitare, Eliot à souvent endosser le role de producteur, réalisant les boîtes à rythmes et supervisant l'enregistrement et le mixage, permettant dès 2001 d'enregistrer un premier album éponyme. Curiosité le poussant également à signer des albums experimentaux en son nom.</p><p>Véritable mercenaire de la note, Eliot continue de proposer des compositions et des paroles au groupe, plus que jamais déterminé à transformer ces idées en pistes concrètes.</p>",
-        "en": "<p>Lionel \"Eliot\" Baudet is, with Pierrot, the cornerstone of NAC. Founding member who demonstrates over the years his mechanical constancy in his ever more ferocious rhythms and his solos borrowing from psychedelia.</p><p>In addition to the guitar, Eliot often takes on the role of producer, producing drum machines and supervising the recording and mixing, allowing the recording of a first eponymous album in 2001. Curiosity also pushing him to sign experimental albums in his name.</p><p>A true mercenary of the note, Eliot continues to offer compositions and lyrics to the group, more determined than ever to transform these ideas into concrete ideas.</p>",
         "de": "<p>Lionel „Eliot“ Baudet ist zusammen mit Pierrot der Eckpfeiler von NAC. Gründungsmitglied, das im Laufe der Jahre seine mechanische Konstanz in seinen immer wilderen Rhythmen und seinen an Psychedelia angelehnten Soli unter Beweis stellt.</p><p>Neben der Gitarre übernimmt Eliot oft die Rolle des Produzenten und produziert Resonanzkörper. Rhythmen und die Überwachung der Aufnahme und des Mixes, was die Aufnahme eines ersten gleichnamigen Albums im Jahr 2001 ermöglichte. Die Neugier trieb ihn auch dazu, in seinem Namen experimentelle Alben zu signieren.</p><p>Als wahrer Söldner der Musik bietet Eliot der Gruppe weiterhin Kompositionen und Texte an, entschlossener denn je, diese Ideen in konkrete Ideen umzusetzen.</p>",
+        "en": "<p>Lionel \"Eliot\" Baudet is, with Pierrot, the cornerstone of NAC. Founding member who demonstrates over the years his mechanical constancy in his ever more ferocious rhythms and his solos borrowing from psychedelia.</p><p>In addition to the guitar, Eliot often takes on the role of producer, producing drum machines and supervising the recording and mixing, allowing the recording of a first eponymous album in 2001. Curiosity also pushing him to sign experimental albums in his name.</p><p>A true mercenary of the note, Eliot continues to offer compositions and lyrics to the group, more determined than ever to transform these ideas into concrete ideas.</p>",
         "es": "<p>Lionel \"Eliot\" Baudet es, junto con Pierrot, la piedra angular de NAC. Miembro fundador que demuestra a lo largo de los años su constancia mecánica en sus ritmos cada vez más feroces y en sus solos inspirados en la psicodelia.</p><p>Además de la guitarra, Eliot suele asumir el papel de productor, produciendo cajas de resonancia. y supervisando la grabación y mezcla, lo que permitió la grabación de un primer álbum homónimo en 2001. La curiosidad también le empuja a firmar álbumes experimentales con su nombre.</p><p>Verdadero mercenario de la nota, Eliot sigue ofreciendo composiciones y letras al grupo, más decidido que nunca a transformar estas ideas en ideas concretas.</p>",
-        "it": "<p>Lionel “Eliot” Baudet è, insieme a Pierrot, la pietra angolare dei NAC. Membro fondatore che, negli anni, dimostra una costanza meccanica nelle sue ritmiche sempre più feroci e nei suoi assoli intrisi di psichedelia.</p><p>Oltre alla chitarra, Eliot ha spesso assunto il ruolo di produttore, realizzando le drum machine e supervisionando la registrazione e il missaggio, permettendo già nel 2001 di incidere un primo album omonimo. La sua curiosità lo ha spinto anche a firmare album sperimentali a suo nome.</p><p>Vero mercenario della nota, Eliot continua a proporre al gruppo nuove composizioni e testi, più determinato che mai a trasformare queste idee in brani concreti.</p>"
+        "fr": "<p>Lionel \"Eliot\" Baudet est, avec Pierrot, la pierre angulaire de NAC. Membre fondateur qui démontre par dela les années sa constance mécanique dans ses rythmiques toujours plus féroces et ses solos emprunts de psychédélisme.</p><p>En plus de la guitare, Eliot à souvent endosser le role de producteur, réalisant les boîtes à rythmes et supervisant l'enregistrement et le mixage, permettant dès 2001 d'enregistrer un premier album éponyme. Curiosité le poussant également à signer des albums experimentaux en son nom.</p><p>Véritable mercenaire de la note, Eliot continue de proposer des compositions et des paroles au groupe, plus que jamais déterminé à transformer ces idées en pistes concrètes.</p>",
+        "it": "<p>Lionel “Eliot” Baudet è, insieme a Pierrot, la pietra angolare dei NAC. Membro fondatore che, negli anni, dimostra una costanza meccanica nelle sue ritmiche sempre più feroci e nei suoi assoli intrisi di psichedelia.</p><p>Oltre alla chitarra, Eliot ha spesso assunto il ruolo di produttore, realizzando le drum machine e supervisionando la registrazione e il missaggio, permettendo già nel 2001 di incidere un primo album omonimo. La sua curiosità lo ha spinto anche a firmare album sperimentali a suo nome.</p><p>Vero mercenario della nota, Eliot continua a proporre al gruppo nuove composizioni e testi, più determinato che mai a trasformare queste idee in brani concreti.</p>",
+        "pt": "<p>Lionel “Eliot” Baudet é, juntamente com Pierrot, uma das pedras angulares dos NAC. Membro fundador, tem demonstrado ao longo dos anos uma consistência quase mecânica nas suas ritmicas, cada vez mais ferozes, e nos seus solos impregnados de psicadelismo.</p><p>Para além da guitarra, Eliot assumiu frequentemente o papel de produtor, criando as baterias eletrónicas e supervisionando a gravação e a mistura, o que permitiu à banda gravar, já em 2001, um primeiro álbum homónimo. A sua curiosidade levou-o também a assinar álbuns experimentais em nome próprio.</p><p>Verdadeiro mercenário da nota, Eliot continua a apresentar novas composições e letras à banda, mais determinado do que nunca a transformar estas ideias em temas concretos.</p>"
       },
-      "roles": ["guitar"],
+      "roles": [
+        {
+          "role": "guitar"
+        }
+      ],
       "range": "1994-"
     }, {
-      "fullName": "Arthur Beaulieu",
-      "picture": "Arthur.webp",
-      "pictureCredit": "Raphaël Beekmann",
-      "bio": {
-        "fr": "<p>Arthur Beaulieu à depuis son plus jeune age manifesté un interet certains pour la musique. Suivant d'abord un cursus classique au violon, il découvre à l'adolescence les rythmes chaloupés du rock, découverte qui le ménèra naturellement à la guitare, puis à la basse.</p><p>Après le split d'un premier groupe de Trash Metal, David le vagabond flaire le bon fillon et propose à Arthur de prendre la basse pour NAC. Proposition qui emènera de fil en aiguille le bassiste à prendre en main la production et à contribuer aux compositions et arrangements du groupe.</p><p>Avec la sortie de Dystopie en 2021, Arthur à également écris et interprété les parties de clavier, ainsi que les parties de violons, son amour initial pour la musique. Nul doute qu'il récidivera sur un certains opus à venir...</p>",
-        "en": "<p>Arthur Beaulieu has shown a certain interest in music since he was very young. First following a classical course on the violin, as a teenager he discovered the swaying rhythms of rock, a discovery which naturally led him to the guitar, then to the bass.</p><p>After the split of a first Trash Metal band, David the tramp smells the right guy and offers Arthur to take the bass for NAC. Proposal which will gradually lead the bassist to take charge of production and contribute to the group's compositions and arrangements.</p><p>With the release of Dystopie in 2021, Arthur also wrote and performed the keyboard parts, as well as violin parts, his initial love for music. There is no doubt that he will do it again on a certain opus to come...</p>",
-        "de": "<p>Arthur Beaulieu zeigte schon in jungen Jahren ein gewisses Interesse an Musik. Nachdem er zunächst einen klassischen Geigenunterricht absolvierte, entdeckte er als Teenager die wogenden Rhythmen des Rock, eine Entdeckung, die ihn natürlich zur Gitarre und dann zum Bass führte.</p><p>Nach der Trennung eines ersten Trash Metal David, der Vagabund, erkennt den richtigen Mann und bietet Arthur an, den Bass für NAC zu übernehmen. Vorschlag, der nach und nach dazu führen wird, dass der Bassist die Produktion übernimmt und zu den Kompositionen und Arrangements der Gruppe beiträgt.</p><p>Mit der Veröffentlichung von Dystopia im Jahr 2021 schrieb und spielte Arthur auch die Keyboardparts sowie die Violine Teile, seine anfängliche Liebe zur Musik. Es besteht kein Zweifel, dass er es bei einem bestimmten Werk noch einmal tun wird ...</p>",
-        "es": "<p>Arthur Beaulieu ha mostrado cierto interés por la música desde muy joven. Primero siguiendo un curso de violín clásico, siendo adolescente descubrió los ritmos oscilantes del rock, descubrimiento que naturalmente lo llevó a la guitarra y luego al bajo.</p><p>Después de la separación de un primer Trash Metal grupo, David el vagabundo huele al chico adecuado y le ofrece a Arthur tomar el bajo para NAC. Propuesta que poco a poco llevará al bajista a hacerse cargo de la producción y contribuir a las composiciones y arreglos del grupo.</p><p>Con el lanzamiento de Dystopia en 2021, Arthur también escribió e interpretó las partes de teclado, además del violín. partes, su amor inicial por la música. No hay duda de que lo volverá a hacer en una obra determinada que está por venir...</p>",
-        "it": "<p>Arthur Beaulieu ha manifestato fin da giovanissimo un chiaro interesse per la musica. Seguendo inizialmente un percorso classico con il violino, scopre nell'adolescenza i ritmi sinuosi del rock — una scoperta che lo porterà naturalmente alla chitarra e poi al basso.</p><p>Dopo lo scioglimento di un primo gruppo di thrash metal, David il vagabondo fiuta la buona occasione e propone ad Arthur di prendere in mano il basso per i NAC. Una proposta che, passo dopo passo, porterà il bassista a occuparsi anche della produzione e a contribuire alle composizioni e agli arrangiamenti del gruppo.</p><p>Con l'uscita di Dystopie nel 2021, Arthur ha inoltre scritto e interpretato le parti di tastiera e di violino, il suo primo amore musicale. Non c'è dubbio che replicherà in qualche prossimo lavoro...</p>"
+      "name": "Arthur Beaulieu",
+      "picture": {
+        "credit": "Raphaël Beekmann",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/Arthur.webp"
+            }
+          }
+        }
       },
-      "roles": ["bass"],
+      "bio": {
+        "de": "<p>Arthur Beaulieu zeigte schon in jungen Jahren ein gewisses Interesse an Musik. Nachdem er zunächst einen klassischen Geigenunterricht absolvierte, entdeckte er als Teenager die wogenden Rhythmen des Rock, eine Entdeckung, die ihn natürlich zur Gitarre und dann zum Bass führte.</p><p>Nach der Trennung eines ersten Trash Metal David, der Vagabund, erkennt den richtigen Mann und bietet Arthur an, den Bass für NAC zu übernehmen. Vorschlag, der nach und nach dazu führen wird, dass der Bassist die Produktion übernimmt und zu den Kompositionen und Arrangements der Gruppe beiträgt.</p><p>Mit der Veröffentlichung von Dystopia im Jahr 2021 schrieb und spielte Arthur auch die Keyboardparts sowie die Violine Teile, seine anfängliche Liebe zur Musik. Es besteht kein Zweifel, dass er es bei einem bestimmten Werk noch einmal tun wird ...</p>",
+        "en": "<p>Arthur Beaulieu has shown a certain interest in music since he was very young. First following a classical course on the violin, as a teenager he discovered the swaying rhythms of rock, a discovery which naturally led him to the guitar, then to the bass.</p><p>After the split of a first Trash Metal band, David the tramp smells the right guy and offers Arthur to take the bass for NAC. Proposal which will gradually lead the bassist to take charge of production and contribute to the group's compositions and arrangements.</p><p>With the release of Dystopie in 2021, Arthur also wrote and performed the keyboard parts, as well as violin parts, his initial love for music. There is no doubt that he will do it again on a certain opus to come...</p>",
+        "es": "<p>Arthur Beaulieu ha mostrado cierto interés por la música desde muy joven. Primero siguiendo un curso de violín clásico, siendo adolescente descubrió los ritmos oscilantes del rock, descubrimiento que naturalmente lo llevó a la guitarra y luego al bajo.</p><p>Después de la separación de un primer Trash Metal grupo, David el vagabundo huele al chico adecuado y le ofrece a Arthur tomar el bajo para NAC. Propuesta que poco a poco llevará al bajista a hacerse cargo de la producción y contribuir a las composiciones y arreglos del grupo.</p><p>Con el lanzamiento de Dystopia en 2021, Arthur también escribió e interpretó las partes de teclado, además del violín. partes, su amor inicial por la música. No hay duda de que lo volverá a hacer en una obra determinada que está por venir...</p>",
+        "fr": "<p>Arthur Beaulieu à depuis son plus jeune age manifesté un interet certains pour la musique. Suivant d'abord un cursus classique au violon, il découvre à l'adolescence les rythmes chaloupés du rock, découverte qui le ménèra naturellement à la guitare, puis à la basse.</p><p>Après le split d'un premier groupe de Trash Metal, David le vagabond flaire le bon fillon et propose à Arthur de prendre la basse pour NAC. Proposition qui emènera de fil en aiguille le bassiste à prendre en main la production et à contribuer aux compositions et arrangements du groupe.</p><p>Avec la sortie de Dystopie en 2021, Arthur à également écris et interprété les parties de clavier, ainsi que les parties de violons, son amour initial pour la musique. Nul doute qu'il récidivera sur un certains opus à venir...</p>",
+        "it": "<p>Arthur Beaulieu ha manifestato fin da giovanissimo un chiaro interesse per la musica. Seguendo inizialmente un percorso classico con il violino, scopre nell'adolescenza i ritmi sinuosi del rock — una scoperta che lo porterà naturalmente alla chitarra e poi al basso.</p><p>Dopo lo scioglimento di un primo gruppo di thrash metal, David il vagabondo fiuta la buona occasione e propone ad Arthur di prendere in mano il basso per i NAC. Una proposta che, passo dopo passo, porterà il bassista a occuparsi anche della produzione e a contribuire alle composizioni e agli arrangiamenti del gruppo.</p><p>Con l'uscita di Dystopie nel 2021, Arthur ha inoltre scritto e interpretato le parti di tastiera e di violino, il suo primo amore musicale. Non c'è dubbio che replicherà in qualche prossimo lavoro...</p>",
+        "pt": "<p>Arthur Beaulieu revelou desde muito jovem um claro interesse pela música. Começando por seguir um percurso clássico com o violino, descobriu na adolescência os ritmos sinuosos do rock — uma descoberta que o levaria naturalmente à guitarra e, mais tarde, ao baixo.</p><p>Após a dissolução de uma primeira banda de thrash metal, David, o eterno vagabundo, farejou uma boa oportunidade e propôs a Arthur que assumisse o baixo nos NAC. Uma proposta que, passo a passo, levaria o baixista a assumir também responsabilidades na produção e a contribuir para as composições e os arranjos da banda.</p><p>Com o lançamento de Dystopie, em 2021, Arthur escreveu e interpretou também as partes de teclado e violino, o seu primeiro amor musical. Não há dúvida de que voltará a fazê-lo num próximo trabalho...</p>"
+      },
+      "roles": [
+        {
+          "role": "bass"
+        }
+      ],
       "range": "2017-"
     }, {
-      "fullName": "Tom Souty",
-      "picture": "Tom.webp",
-      "pictureCredit": "Arthur Beaulieu",
-      "bio": {
-        "fr": "<p>Tom Souty est un talentueux guitariste, qui s'illustre depuis son plus jeune age par une maitrise absolument stupéfiante de son instrument. Son parcous musical écléctique l'emène au sein de formations Jazz, Death Metal, Progressive Rock et bien d'autre styles qui viennent enrichir sa palette tonale.</p><p>Toujours avide de tester de nouveaux horizon musicaux, Tom à depuis peu rejoins les rangs de NAC pour endosser le role de batteur. Un nouveau challenge pour le prodige qui excelle à fournir des <i>grooves</i> impeccablement exécutés.</p><p>À cela s'ajoute de solides connaissances sur les arrangements et la composition, faisant de Tom un atout polyvalent, à la noblesse d'âme inégalée.</p>",
-        "en": "<p>Tom Souty is a talented guitarist, who has distinguished himself since a young age with an absolutely astonishing mastery of his instrument. His eclectic musical career takes him to Jazz, Death Metal, Progressive Rock and many other styles which enrich his tonal palette.</p><p>Always eager to test new musical horizons, Tom had since joined the ranks of NAC to take on the role of drummer. A new challenge for the prodigy who excels in providing impeccably executed <i>grooves</i>.</p><p>Added to this is solid knowledge of arrangements and composition, making Tom a versatile asset, with unparalleled nobility of soul.</p>",
-        "de": "<p>Tom Souty ist ein talentierter Gitarrist, der sich schon in jungen Jahren durch eine absolut erstaunliche Beherrschung seines Instruments auszeichnet. Seine vielseitige musikalische Karriere führt ihn zu Jazz, Death Metal, Progressive Rock und vielen anderen Stilen, die seine Klangpalette bereichern.</p><p>Tom ist immer bestrebt, neue musikalische Horizonte zu testen, und hat sich schon früh den Reihen von NAC angeschlossen zur Rolle des Schlagzeugers. Eine neue Herausforderung für das Wunderkind, das sich dadurch auszeichnet, tadellos ausgeführte <i>Grooves</i> zu liefern.</p><p>Dazu kommen solide Kenntnisse in Arrangements und Komposition, die Tom zu einem vielseitigen Aktivisten mit beispielloser Seelenadligheit machen.</p>",
-        "es": "<p>Tom Souty es un guitarrista talentoso, que se ha distinguido desde muy joven por un dominio absolutamente sorprendente de su instrumento. Su ecléctica carrera musical lo lleva al Jazz, Death Metal, Rock Progresivo y muchos otros estilos que enriquecen su paleta tonal.</p><p>Siempre ansioso por probar nuevos horizontes musicales, Tom desde pequeño se une a las filas de NAC para tomar sobre el papel del baterista. Un nuevo desafío para el prodigio que se destaca por proporcionar <i>ritmos</i> impecablemente ejecutados.</p><p>A esto se suma un sólido conocimiento de arreglos y composición, lo que convierte a Tom en un activo versátil, con una nobleza de alma incomparable.</p>",
-        "it": "<p>Tom Souty è un chitarrista talentuoso, che fin da giovanissimo si distingue per una padronanza assolutamente stupefacente del suo strumento. Il suo percorso musicale eclettico lo porta a far parte di formazioni jazz, death metal, progressive rock e molti altri stili che arricchiscono la sua tavolozza sonora.</p><p>Sempre desideroso di esplorare nuovi orizzonti musicali, Tom si è recentemente unito ai ranghi dei NAC per assumere il ruolo di batterista. Una nuova sfida per il prodigio, che eccelle nel fornire groove impeccabilmente eseguiti.</p><p>A tutto ciò si aggiungono solide conoscenze negli arrangiamenti e nella composizione, facendo di Tom una risorsa versatile, dalla nobiltà d'animo senza pari.</p>"
+      "name": "Tom Souty",
+      "picture": {
+        "credit": "Arthur Beaulieu",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/Tom.webp"
+            }
+          }
+        }
       },
-      "roles": ["drums"],
+      "bio": {
+        "de": "<p>Tom Souty ist ein talentierter Gitarrist, der sich schon in jungen Jahren durch eine absolut erstaunliche Beherrschung seines Instruments auszeichnet. Seine vielseitige musikalische Karriere führt ihn zu Jazz, Death Metal, Progressive Rock und vielen anderen Stilen, die seine Klangpalette bereichern.</p><p>Tom ist immer bestrebt, neue musikalische Horizonte zu testen, und hat sich schon früh den Reihen von NAC angeschlossen zur Rolle des Schlagzeugers. Eine neue Herausforderung für das Wunderkind, das sich dadurch auszeichnet, tadellos ausgeführte <i>Grooves</i> zu liefern.</p><p>Dazu kommen solide Kenntnisse in Arrangements und Komposition, die Tom zu einem vielseitigen Aktivisten mit beispielloser Seelenadligheit machen.</p>",
+        "en": "<p>Tom Souty is a talented guitarist, who has distinguished himself since a young age with an absolutely astonishing mastery of his instrument. His eclectic musical career takes him to Jazz, Death Metal, Progressive Rock and many other styles which enrich his tonal palette.</p><p>Always eager to test new musical horizons, Tom had since joined the ranks of NAC to take on the role of drummer. A new challenge for the prodigy who excels in providing impeccably executed <i>grooves</i>.</p><p>Added to this is solid knowledge of arrangements and composition, making Tom a versatile asset, with unparalleled nobility of soul.</p>",
+        "es": "<p>Tom Souty es un guitarrista talentoso, que se ha distinguido desde muy joven por un dominio absolutamente sorprendente de su instrumento. Su ecléctica carrera musical lo lleva al Jazz, Death Metal, Rock Progresivo y muchos otros estilos que enriquecen su paleta tonal.</p><p>Siempre ansioso por probar nuevos horizontes musicales, Tom desde pequeño se une a las filas de NAC para tomar sobre el papel del baterista. Un nuevo desafío para el prodigio que se destaca por proporcionar <i>ritmos</i> impecablemente ejecutados.</p><p>A esto se suma un sólido conocimiento de arreglos y composición, lo que convierte a Tom en un activo versátil, con una nobleza de alma incomparable.</p>",
+        "fr": "<p>Tom Souty est un talentueux guitariste, qui s'illustre depuis son plus jeune age par une maitrise absolument stupéfiante de son instrument. Son parcous musical écléctique l'emène au sein de formations Jazz, Death Metal, Progressive Rock et bien d'autre styles qui viennent enrichir sa palette tonale.</p><p>Toujours avide de tester de nouveaux horizon musicaux, Tom à depuis peu rejoins les rangs de NAC pour endosser le role de batteur. Un nouveau challenge pour le prodige qui excelle à fournir des <i>grooves</i> impeccablement exécutés.</p><p>À cela s'ajoute de solides connaissances sur les arrangements et la composition, faisant de Tom un atout polyvalent, à la noblesse d'âme inégalée.</p>",
+        "it": "<p>Tom Souty è un chitarrista talentuoso, che fin da giovanissimo si distingue per una padronanza assolutamente stupefacente del suo strumento. Il suo percorso musicale eclettico lo porta a far parte di formazioni jazz, death metal, progressive rock e molti altri stili che arricchiscono la sua tavolozza sonora.</p><p>Sempre desideroso di esplorare nuovi orizzonti musicali, Tom si è recentemente unito ai ranghi dei NAC per assumere il ruolo di batterista. Una nuova sfida per il prodigio, che eccelle nel fornire groove impeccabilmente eseguiti.</p><p>A tutto ciò si aggiungono solide conoscenze negli arrangiamenti e nella composizione, facendo di Tom una risorsa versatile, dalla nobiltà d'animo senza pari.</p>",
+        "pt": "<p>Tom Souty é um guitarrista talentoso que, desde muito jovem, se destaca por um domínio absolutamente impressionante do seu instrumento. O seu percurso musical eclético levou-o a integrar bandas de jazz, death metal, rock progressivo e muitos outros estilos que enriquecem a sua paleta sonora.</p><p>Sempre desejoso de explorar novos horizontes musicais, Tom juntou-se recentemente às fileiras dos NAC para assumir o papel de baterista. Um novo desafio para este prodígio, que se destaca pela capacidade de criar grooves executados com uma precisão impecável.</p><p>A tudo isto juntam-se sólidos conhecimentos de arranjo e composição, fazendo de Tom um elemento versátil, dotado de uma nobreza de espírito sem igual.</p>"
+      },
+      "roles": [
+        {
+          "role": "drums"
+        }
+      ],
       "range": "2023-"
     }
   ],
   "pastMembers": [
     {
-      "fullName": "Sylvain Mallet",
-      "picture": "Sylvain.webp",
-      "pictureCredit": "Guillaume Crantz",
-      "bio": {
-        "fr": "<p>Sylvain Mallet à rejoins le groupe en 2015 suite au départ de Thomas, batteur officieux et intermittent du groupe, pour le Canada. Batteur autodidacte, Sylvain à apporté tel un briscard sur-motivé ses <em>grooves</em> puissants et déterminés de nombreuses années durant au groupe.</p><br><p>Véritable signature rythmique du son de Dystopie, il apportera sa touche à cet opus dans des descentes et appels uniques. Il quittera finalement le groupe à la fin 2022.</p>",
-        "en": "<p>Sylvain Mallet joined the group in 2015 following the departure of Thomas, the group's unofficial and intermittent drummer, for Canada. Self-taught drummer, Sylvain brought his powerful and determined <em>grooves</em> like an over-motivated veteran to the group for many years.</p><br><p>A true rhythmic signature of the sound of Dystopie, he will bring his touch to this opus in unique descents and calls. He will finally leave the group at the end of 2022.</p>",
-        "de": "<p>Sylvain Mallet trat der Gruppe im Jahr 2015 bei, nachdem Thomas, der inoffizielle und zeitweilige Schlagzeuger der Gruppe, nach Kanada abgewandert war. Der autodidaktische Schlagzeuger Sylvain brachte über viele Jahre hinweg seine kraftvollen und entschlossenen <em>Grooves</em> wie ein übermotivierter Veteran in die Gruppe ein.</p><br><p>Eine wahre rhythmische Signatur des Sounds von Dystopia, er wird diesem Werk in einzigartigen Abstiegen und Aufrufen seine Note verleihen. Schließlich verließ er die Band Ende 2022.</p>",
-        "es": "<p>Sylvain Mallet se unió al grupo en 2015 tras la partida de Thomas, el baterista intermitente y no oficial del grupo, a Canadá. Batería autodidacta, Sylvain aportó al grupo sus <em>grooves</em> poderosos y decididos como un veterano sobremotivado durante muchos años.</p><br><p>Una verdadera firma rítmica del sonido de Distopía, aportará su toque a esta obra en descensos y llamadas únicos. Finalmente dejará el grupo a finales de 2022.</p>",
-        "it": "<p>Sylvain Mallet si è unito al gruppo nel 2015, in seguito alla partenza di Thomas, batterista ufficioso e intermittente della band, per il Canada. Batterista autodidatta, Sylvain ha portato al gruppo, come un veterano super motivato, i suoi groove potenti e decisi per molti anni.</p><p>Vera firma ritmica del suono di Dystopie, ha contribuito a questo album con fill e passaggi unici. Ha infine lasciato il gruppo alla fine del 2022.</p>"
+      "name": "Sylvain Mallet",
+      "picture": {
+        "credit": "Guillaume Crantz",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/Sylvain.webp"
+            }
+          }
+        }
       },
-      "roles": ["drums"],
+      "bio": {
+        "de": "<p>Sylvain Mallet trat der Gruppe im Jahr 2015 bei, nachdem Thomas, der inoffizielle und zeitweilige Schlagzeuger der Gruppe, nach Kanada abgewandert war. Der autodidaktische Schlagzeuger Sylvain brachte über viele Jahre hinweg seine kraftvollen und entschlossenen <em>Grooves</em> wie ein übermotivierter Veteran in die Gruppe ein.</p><br><p>Eine wahre rhythmische Signatur des Sounds von Dystopia, er wird diesem Werk in einzigartigen Abstiegen und Aufrufen seine Note verleihen. Schließlich verließ er die Band Ende 2022.</p>",
+        "en": "<p>Sylvain Mallet joined the group in 2015 following the departure of Thomas, the group's unofficial and intermittent drummer, for Canada. Self-taught drummer, Sylvain brought his powerful and determined <em>grooves</em> like an over-motivated veteran to the group for many years.</p><br><p>A true rhythmic signature of the sound of Dystopie, he will bring his touch to this opus in unique descents and calls. He will finally leave the group at the end of 2022.</p>",
+        "es": "<p>Sylvain Mallet se unió al grupo en 2015 tras la partida de Thomas, el baterista intermitente y no oficial del grupo, a Canadá. Batería autodidacta, Sylvain aportó al grupo sus <em>grooves</em> poderosos y decididos como un veterano sobremotivado durante muchos años.</p><br><p>Una verdadera firma rítmica del sonido de Distopía, aportará su toque a esta obra en descensos y llamadas únicos. Finalmente dejará el grupo a finales de 2022.</p>",
+        "fr": "<p>Sylvain Mallet à rejoins le groupe en 2015 suite au départ de Thomas, batteur officieux et intermittent du groupe, pour le Canada. Batteur autodidacte, Sylvain à apporté tel un briscard sur-motivé ses <em>grooves</em> puissants et déterminés de nombreuses années durant au groupe.</p><br><p>Véritable signature rythmique du son de Dystopie, il apportera sa touche à cet opus dans des descentes et appels uniques. Il quittera finalement le groupe à la fin 2022.</p>",
+        "it": "<p>Sylvain Mallet si è unito al gruppo nel 2015, in seguito alla partenza di Thomas, batterista ufficioso e intermittente della band, per il Canada. Batterista autodidatta, Sylvain ha portato al gruppo, come un veterano super motivato, i suoi groove potenti e decisi per molti anni.</p><p>Vera firma ritmica del suono di Dystopie, ha contribuito a questo album con fill e passaggi unici. Ha infine lasciato il gruppo alla fine del 2022.</p>",
+        "pt": "<p>Sylvain Mallet juntou-se à banda em 2015, na sequência da partida de Thomas, baterista não oficial e intermitente do grupo, para o Canadá. Baterista autodidata, Sylvain trouxe para a banda, com o entusiasmo de um verdadeiro veterano supermotivado, os seus grooves poderosos e incisivos, que marcaram o grupo durante vários anos.</p><p>Verdadeira assinatura rítmica do som de Dystopie, contribuiu para este álbum com fills e passagens únicas. Acabou por deixar a banda no final de 2022.</p>"
+      },
+      "roles": [
+        {
+          "role": "drums"
+        }
+      ],
       "range": "2015-2022"
     }
   ],
   "events": [
     {
-      "title": "Éphémère'n'Roll",
-      "picture": "MBPEVT027.webp",
+      "name": "Éphémère'n'Roll",
+      "picture": {
+        "credit": "Messe Basse Production",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/events/MBPEVT027.webp"
+            }
+          }
+        }
+      },
       "date": "2026-01-17",
       "place": "Le Tremplin, Châteaufort",
       "url": "https://www.facebook.com/events/748947891514829",
       "description": {
-        "fr": "<p>Un jour. Sept groupes. Des riffs, des rires et des rencontres. Le 17 janvier 2026, Châteaufort devient la capitale du gros son le temps d'une journée. Bienvenue à Éphémère'n'Roll — là où la musique vit, le temps d'un instant.</p>",
-        "en": "<p>One day. Seven bands. Riffs, laughter, and new connections. On January 17, 2026, Châteaufort becomes the capital of heavy sound for a single day. Welcome to Éphémère'n'Roll — where music comes alive, if only for a moment.</p>",
         "de": "<p>Ein Tag. Sieben Bands. Riffs, Lachen und neue Begegnungen. Am 17. Januar 2026 wird Châteaufort für einen Tag zur Hauptstadt des schweren Klangs. Willkommen bei Éphémère'n'Roll – wo die Musik lebendig wird, wenn auch nur für einen Moment.</p>",
+        "en": "<p>One day. Seven bands. Riffs, laughter, and new connections. On January 17, 2026, Châteaufort becomes the capital of heavy sound for a single day. Welcome to Éphémère'n'Roll — where music comes alive, if only for a moment.</p>",
         "es": "<p>Un día. Siete bandas. Riffs, risas y nuevas conexiones. El 17 de enero de 2026, Châteaufort se convierte en la capital del sonido pesado por un solo día. Bienvenidos a Éphémère'n'Roll, donde la música cobra vida, aunque sea por un instante.</p>",
-        "it": "<p>Un giorno. Sette band. Riff, risate e nuove connessioni. Il 17 gennaio 2026, Châteaufort diventa per un giorno la capitale del suono pesante. Benvenuti a Éphémère'n'Roll, dove la musica prende vita, seppur per un solo momento.</p>"
-      }    
+        "fr": "<p>Un jour. Sept groupes. Des riffs, des rires et des rencontres. Le 17 janvier 2026, Châteaufort devient la capitale du gros son le temps d'une journée. Bienvenue à Éphémère'n'Roll — là où la musique vit, le temps d'un instant.</p>",
+        "it": "<p>Un giorno. Sette band. Riff, risate e nuove connessioni. Il 17 gennaio 2026, Châteaufort diventa per un giorno la capitale del suono pesante. Benvenuti a Éphémère'n'Roll, dove la musica prende vita, seppur per un solo momento.</p>",
+        "pt": "<p>Um dia. Sete bandas. Riffs, gargalhadas e novas ligações. A 17 de janeiro de 2026, Châteaufort torna-se, por um dia, a capital do som pesado. Bem-vindos ao Éphémère'n'Roll, onde a música ganha vida, ainda que por um breve instante.</p>"
+      }
     }, {
-      "title": "Pré-Fête de la Musique",
-      "picture": "MBPEVT019.webp",
+      "name": "Pré-Fête de la Musique",
+      "picture": {
+        "credit": "Messe Basse Production",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/events/MBPEVT019.webp"
+            }
+          }
+        }
+      },
       "date": "2025-06-20",
       "place": "O'Massy Pale - Massy",
       "url": "https://www.facebook.com/events/609111838264977/",
       "description": {
-        "fr": "<p>Le 20 juin, à l'occasion d'une pré Fête de la Musique organisée par le O'Massy Pale, le groupe NAC ouvrira la soirée en live de 17h à 18h avec une performance électrique qui ravira tout les amateurs de gros son. L'occasion pour le groupe de mettre en lumière son album à venir avec une setlist entièrement composé de titres inédits.</p>",
-        "en": "<p>On June 20th, as part of a pre-Fête de la Musique event organized by O'Massy Pale, the band NAC will kick off the evening with a live performance from 5 PM to 6 PM, delivering an electrifying show that will thrill all fans of heavy sound. This will be an opportunity for the band to showcase their upcoming album with a setlist made up entirely of unreleased tracks.</p>",
         "de": "<p>Am 20. Juni, anlässlich einer Vor-Fête de la Musique, die vom O'Massy Pale organisiert wird, wird die Band NAC den Abend live von 17 bis 18 Uhr mit einer elektrisierenden Performance eröffnen, die alle Liebhaber von kraftvollem Sound begeistern wird. Für die Band ist dies die Gelegenheit, ihr kommendes Album vorzustellen – mit einer Setlist, die ausschließlich aus unveröffentlichten Titeln besteht.</p>",
+        "en": "<p>On June 20th, as part of a pre-Fête de la Musique event organized by O'Massy Pale, the band NAC will kick off the evening with a live performance from 5 PM to 6 PM, delivering an electrifying show that will thrill all fans of heavy sound. This will be an opportunity for the band to showcase their upcoming album with a setlist made up entirely of unreleased tracks.</p>",
         "es": "<p>El 20 de junio, con motivo de una pre-Fête de la Musique organizada por O'Massy Pale, el grupo NAC abrirá la velada en directo de 17:00 a 18:00 con una actuación electrizante que encantará a todos los amantes del sonido potente. Será una ocasión perfecta para que la banda presente su próximo álbum, con un repertorio compuesto íntegramente por temas inéditos.</p>",
-        "it": "<p>Il 20 giugno, in occasione di una pre-Fête de la Musique organizzata dall'O'Massy Pale, il gruppo NAC aprirà la serata dal vivo dalle 17:00 alle 18:00 con una performance elettrizzante che entusiasmerà tutti gli amanti del sound potente. Sarà un'occasione per la band di mettere in risalto il suo prossimo album, con una setlist composta interamente da brani inediti.</p>"
-      }    
+        "fr": "<p>Le 20 juin, à l'occasion d'une pré Fête de la Musique organisée par le O'Massy Pale, le groupe NAC ouvrira la soirée en live de 17h à 18h avec une performance électrique qui ravira tout les amateurs de gros son. L'occasion pour le groupe de mettre en lumière son album à venir avec une setlist entièrement composé de titres inédits.</p>",
+        "it": "<p>Il 20 giugno, in occasione di una pre-Fête de la Musique organizzata dall'O'Massy Pale, il gruppo NAC aprirà la serata dal vivo dalle 17:00 alle 18:00 con una performance elettrizzante che entusiasmerà tutti gli amanti del sound potente. Sarà un'occasione per la band di mettere in risalto il suo prossimo album, con una setlist composta interamente da brani inediti.</p>",
+        "pt": "<p>No dia 20 de junho, por ocasião de uma pré-Fête de la Musique organizada pelo O'Massy Pale, a banda NAC dará início à noite com um concerto ao vivo, das 17h00 às 18h00, com uma atuação eletrizante que irá entusiasmar todos os amantes de sonoridades poderosas. Será uma oportunidade para a banda dar destaque ao seu próximo álbum, apresentando um alinhamento composto inteiramente por temas inéditos.</p>"
+      }
     }, {
-      "title": "Fête de la Musique",
-      "picture": "MBPEVT005.webp",
+      "name": "Fête de la Musique",
+      "picture": {
+        "credit": "Messe Basse Production",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/events/MBPEVT005.webp"
+            }
+          }
+        }
+      },
       "date": "2023-06-21",
       "place": "Place Jacques Demy - Paris",
       "url": "https://www.facebook.com/events/1014709576632300/",
       "description": {
-        "fr": "<p>À l'occasion de notre célèbre et enviée fête de la musique, NAC et The Forge se sont associés pour proposer un concert énergique et tenace à même le trottoir. Grâce à un vaste public à l'envie débordante de se défouler, les deux groupes se sont délectés à dérouler leurs setlists, faites de classiques mais aussi de nombreux inédits!</p>",
-        "en": "<p>On the occasion of our famous and much-envied Fête de la Musique, NAC and The Forge joined forces to deliver an energetic and powerful concert right on the sidewalk. Thanks to a large crowd eager to let loose, both bands delighted in performing their setlists — filled with classics as well as many unreleased tracks!</p>",
         "de": "<p>Anlässlich unserer berühmten und viel beneideten Fête de la Musique haben sich NAC und The Forge zusammengeschlossen, um ein energiegeladenes und kraftvolles Konzert direkt auf dem Bürgersteig zu geben. Dank eines großen Publikums, das voller Lust war, sich auszutoben, genossen beide Bands es, ihre Setlists zu präsentieren – bestehend aus Klassikern und vielen unveröffentlichten Songs!</p>",
+        "en": "<p>On the occasion of our famous and much-envied Fête de la Musique, NAC and The Forge joined forces to deliver an energetic and powerful concert right on the sidewalk. Thanks to a large crowd eager to let loose, both bands delighted in performing their setlists — filled with classics as well as many unreleased tracks!</p>",
         "es": "<p>Con motivo de nuestra famosa y envidiada Fête de la Musique, NAC y The Forge se unieron para ofrecer un concierto enérgico y potente directamente en la acera. Gracias a un público numeroso y con un entusiasmo desbordante por desahogarse, ambas bandas disfrutaron interpretando sus setlists, compuestas por clásicos y también por muchos temas inéditos.</p>",
-        "it": "<p>In occasione della nostra celebre e invidiata Fête de la Musique, NAC e The Forge si sono uniti per offrire un concerto energico e grintoso direttamente sul marciapiede. Grazie a un pubblico numeroso e desideroso di scatenarsi, entrambe le band si sono divertite a eseguire le loro setlist, composte da classici e da molti brani inediti.</p>"
-      }    
+        "fr": "<p>À l'occasion de notre célèbre et enviée fête de la musique, NAC et The Forge se sont associés pour proposer un concert énergique et tenace à même le trottoir. Grâce à un vaste public à l'envie débordante de se défouler, les deux groupes se sont délectés à dérouler leurs setlists, faites de classiques mais aussi de nombreux inédits!</p>",
+        "it": "<p>In occasione della nostra celebre e invidiata Fête de la Musique, NAC e The Forge si sono uniti per offrire un concerto energico e grintoso direttamente sul marciapiede. Grazie a un pubblico numeroso e desideroso di scatenarsi, entrambe le band si sono divertite a eseguire le loro setlist, composte da classici e da molti brani inediti.</p>",
+        "pt": "<p>Por ocasião da nossa célebre e invejada Fête de la Musique, os NAC e os The Forge juntaram forças para oferecer um concerto enérgico e intenso, mesmo em plena rua. Perante um público numeroso e cheio de vontade de vibrar ao som da música, ambas as bandas divertiram-se a apresentar os seus alinhamentos, compostos por clássicos e muitos temas inéditos.</p>"
+      }
     }, {
-      "title": "Concert Rock",
-      "picture": "MBPEVT001.webp",
+      "name": "Concert Rock",
+      "picture": {
+        "credit": "Messe Basse Production",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/events/MBPEVT001.webp"
+            }
+          }
+        }
+      },
       "date": "2021-11-20",
       "place": "MJC Jean Vilar - Igny",
       "url": "https://www.facebook.com/events/218779547016796/",
       "description": {
-        "fr": "<p>Mettant en lumière NAC et The Forge, ce concert était pour NAC, l'occasion de promouvoir leur album Dystopie récemment sorti et à The Forge d'assoir leur statut de hauts techniciens au service de la note. Sans aucun doute, le public à permis l'installation d'une ambiance électrique rendant ce premier évènement de Messe Basse exceptionnel.</p>",
-        "en": "<p>Highlighting NAC and The Forge, this concert was an opportunity for NAC to promote their recently released album Dystopie, and for The Forge to affirm their status as highly skilled technicians in the service of music. Without a doubt, the audience helped create an electric atmosphere, making this first Messe Basse event truly exceptional.</p>",
         "de": "<p>Im Mittelpunkt standen NAC und The Forge – dieses Konzert bot NAC die Gelegenheit, ihr kürzlich veröffentlichtes Album Dystopie zu promoten, und The Forge konnte ihren Status als hochqualifizierte Techniker im Dienst der Musik festigen. Zweifellos trug das Publikum dazu bei, eine elektrisierende Atmosphäre zu schaffen, die dieses erste Messe Basse-Event zu etwas Außergewöhnlichem machte.</p>",
+        "en": "<p>Highlighting NAC and The Forge, this concert was an opportunity for NAC to promote their recently released album Dystopie, and for The Forge to affirm their status as highly skilled technicians in the service of music. Without a doubt, the audience helped create an electric atmosphere, making this first Messe Basse event truly exceptional.</p>",
         "es": "<p>Destacando a NAC y The Forge, este concierto fue una oportunidad para que NAC promocionara su álbum Dystopie, recientemente lanzado, y para que The Forge consolidara su estatus de grandes técnicos al servicio de la música. Sin duda, el público contribuyó a crear una atmósfera eléctrica que hizo de este primer evento de Messe Basse algo excepcional.</p>",
-        "it": "<p>Mettendo in risalto NAC e The Forge, questo concerto è stato per NAC l'occasione di promuovere il loro album Dystopie, uscito di recente, e per The Forge di consolidare il loro status di grandi tecnici al servizio della musica. Senza dubbio, il pubblico ha contribuito a creare un'atmosfera elettrizzante, rendendo questo primo evento di Messe Basse davvero eccezionale.</p>"
-      }    
+        "fr": "<p>Mettant en lumière NAC et The Forge, ce concert était pour NAC, l'occasion de promouvoir leur album Dystopie récemment sorti et à The Forge d'assoir leur statut de hauts techniciens au service de la note. Sans aucun doute, le public à permis l'installation d'une ambiance électrique rendant ce premier évènement de Messe Basse exceptionnel.</p>",
+        "it": "<p>Mettendo in risalto NAC e The Forge, questo concerto è stato per NAC l'occasione di promuovere il loro album Dystopie, uscito di recente, e per The Forge di consolidare il loro status di grandi tecnici al servizio della musica. Senza dubbio, il pubblico ha contribuito a creare un'atmosfera elettrizzante, rendendo questo primo evento di Messe Basse davvero eccezionale.</p>",
+        "pt": "<p>Mettendo in risalto NAC e The Forge, questo concerto è stato per NAC l'occasione di promuovere il loro album Dystopie, uscito di recente, e per The Forge di consolidare il loro status di grandi tecnici al servizio della musica. Senza dubbio, il pubblico ha contribuito a creare un'atmosfera elettrizzante, rendendo questo primo evento di Messe Basse davvero eccezionale.</p>"
+      }
     }
   ],
   "releases": [
     {
-      "title": "Dystopie Live",
+      "name": "Dystopie Live",
       "artist": "NAC",
-      "cover": "DystopieLive.webp",
-      "audio": "DystopieLiveExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/DystopieLive.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/DystopieLiveExtract.mp3"
+      },
       "date": "2021-12-06",
       "duration": "51:55",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": false,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/5p2DnceOJ5y0jqtBgSIVX9"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/dystopie-live/1621090635"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B09YVQJV85"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/314162427"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=6Rf4fiKfZiY&list=PLp5D05IpZHwLKjS1HYOAMvtdc3rFaLFze&index=8"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/dystopie-live"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": "https://tidal.com/album/226351768"            
+          "name": "Tidal",
+          "url": "https://tidal.com/album/226351768"
         }, {
           "type": "genius",
-          "url": ""            
+          "name": "Genius",
+          "url": ""
         }, {
           "type": "discogs",
-          "url": "https://www.discogs.com/release/21262774-NAC-Dystopie-Live"            
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/21262774-NAC-Dystopie-Live"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/603ba167-d5ee-4d16-a49d-f62960f35a52"
         }
       ],
       "tracks": [
         {
-          "title": "Tramp",
+          "name": "Tramp",
           "duration": "6:48",
           "composer": "Arthur Beaulieu, Pierre Toïgo",
           "author": "David Béché"
         },
         {
-          "title": "Dystopie",
+          "name": "Dystopie",
           "duration": "6:17",
           "composer": "Philippe Dromard, Pierre Toïgo",
           "author": "Arthur Beaulieu"
         },
         {
-          "title": "Bad Dreams (feat. Tom)",
+          "name": "Bad Dreams (feat. Tom)",
           "duration": "6:55",
           "composer": "Pierre Toïgo",
           "author": "David Béché, Philippe Dromard"
         },
         {
-          "title": "Nature Humaine",
+          "name": "Nature Humaine",
           "duration": "7:22",
           "composer": "Lionel Baudet, Pierre Toïgo",
           "author": "Arthur Beaulieu, Lionel Baudet"
         },
         {
-          "title": "Amor Ciego",
+          "name": "Amor Ciego",
           "duration": "8:25",
           "composer": "Lionel Baudet, Pierre Toïgo",
           "author": "David Béché"
         },
         {
-          "title": "Résilience",
+          "name": "Résilience",
           "duration": "8:19",
           "composer": "Pierre Toïgo",
           "author": "David Béché"
         },
         {
-          "title": "Crad' Bar Boogie",
+          "name": "Crad' Bar Boogie",
           "duration": "7:49",
           "composer": "Pierre Toïgo",
           "author": "David Béché"
         }
       ]
     }, {
-      "title": "Dystopie",
+      "name": "Dystopie",
       "artist": "NAC",
-      "cover": "Dystopie.webp",
-      "audio": "DystopieExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Dystopie.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/DystopieExtract.mp3"
+      },
       "date": "2021-11-09",
       "duration": "46:30",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": true,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/44p4oWCfMZKX9HJt64ncoj"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/dystopie/1588780184"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.com/albums/B09HRC1LJS"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/263543602"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=c8WVsM9SDgc&list=PLp5D05IpZHwLKjS1HYOAMvtdc3rFaLFze"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/dystopie"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": "https://listen.tidal.com/album/200014684"            
+          "name": "Tidal",
+          "url": "https://listen.tidal.com/album/200014684"
         }, {
           "type": "genius",
-          "url": "https://genius.com/albums/Nac-fra/Dystopie"            
+          "name": "Genius",
+          "url": "https://genius.com/albums/Nac-fra/Dystopie"
         }, {
           "type": "discogs",
-          "url": "https://www.discogs.com/release/20399056-NAC-Dystopie"            
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/20399056-NAC-Dystopie"
         }, {
           "type": "musicbrainz",
-          "url": "https://musicbrainz.org/release/39049941-c348-4aeb-b86b-a5af7093d3ea"            
+          "name": "Musicbrainz",
+          "url": "https://musicbrainz.org/release/39049941-c348-4aeb-b86b-a5af7093d3ea"
         }
       ],
       "tracks": [
         {
-          "title": "Crad' Bar Boogie",
+          "name": "Crad' Bar Boogie",
           "duration": "6:48",
           "composer": "Pierre Toïgo",
           "author": "David Béché"
         },
         {
-          "title": "Bad Dreams",
+          "name": "Bad Dreams",
           "duration": "6:08",
           "composer": "Pierre Toïgo",
           "author": "David Béché, Philippe Dromard"
         },
         {
-          "title": "Dystopie",
+          "name": "Dystopie",
           "duration": "6:12",
           "composer": "Philippe Dromard, Pierre Toïgo",
           "author": "Arthur Beaulieu"
         },
         {
-          "title": "Nature Humaine",
+          "name": "Nature Humaine",
           "duration": "6:03",
           "composer": "Lionel Baudet, Pierre Toïgo",
           "author": "Arthur Beaulieu, Lionel Baudet"
         },
         {
-          "title": "Amor Ciego",
+          "name": "Amor Ciego",
           "duration": "6:23",
           "composer": "Lionel Baudet, Pierre Toïgo",
           "author": "David Béché"
         },
         {
-          "title": "Tramp",
+          "name": "Tramp",
           "duration": "6:43",
           "composer": "Arthur Beaulieu, Pierre Toïgo",
           "author": "David Béché"
         },
         {
-          "title": "Résilience (feat. Tom)",
+          "name": "Résilience (feat. Tom)",
           "duration": "8:09",
           "composer": "Pierre Toïgo",
           "author": "David Béché"
         }
       ]
     }, {
-      "title": "Crad' Bar Boogie",
+      "name": "Crad' Bar Boogie",
       "artist": "NAC",
-      "cover": "Crad.webp",
-      "audio": "CradExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Crad.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/CradExtract.mp3"
+      },
       "date": "2021-10-31",
       "duration": "6:08",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": true,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/4zeFpm6v6E2nuCBMSCFL8d"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/crad-bar-boogie/1588777286?i=1588777287"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.com/albums/B09HRB5D81"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/263542232"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=c8WVsM9SDgc"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/crad-bar-boogie-single"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": "https://listen.tidal.com/album/200014704"            
+          "name": "Tidal",
+          "url": "https://listen.tidal.com/album/200014704"
         }, {
           "type": "genius",
-          "url": "https://genius.com/albums/Nac-fra/Crad-bar-boogie-single"            
+          "name": "Genius",
+          "url": "https://genius.com/albums/Nac-fra/Crad-bar-boogie-single"
         }, {
           "type": "discogs",
-          "url": "https://www.discogs.com/release/20398864-NAC-Crad-Bar-Boogie"            
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/20398864-NAC-Crad-Bar-Boogie"
         }, {
           "type": "musicbrainz",
-          "url": "https://musicbrainz.org/release/3921323e-d906-47fe-bc17-e5d359cc4ea3"            
+          "name": "Musicbrainz",
+          "url": "https://musicbrainz.org/release/3921323e-d906-47fe-bc17-e5d359cc4ea3"
         }
       ],
       "tracks": [
         {
-          "title": "Crad' Bar Boogie",
+          "name": "Crad' Bar Boogie",
           "duration": "6:48",
           "composer": "Pierre Toïgo",
           "author": "David Béché"
         }
       ]
     }, {
-      "title": "Tramp",
+      "name": "Tramp",
       "artist": "NAC",
-      "cover": "Tramp.webp",
-      "audio": "TrampExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Tramp.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/TrampExtract.mp3"
+      },
       "date": "2021-10-15",
       "duration": "6:43",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": true,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/4DCYfTa2gWMaBvP6qNBEti"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/tramp-single/1588181001"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.com/albums/B09HJTR29N"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/262556472"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=CsxhdwfJVyk"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/tramp-single-2"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": "https://listen.tidal.com/album/199407447"            
+          "name": "Tidal",
+          "url": "https://listen.tidal.com/album/199407447"
         }, {
           "type": "genius",
-          "url": "https://genius.com/albums/Nac-fra/Tramp-single"            
+          "name": "Genius",
+          "url": "https://genius.com/albums/Nac-fra/Tramp-single"
         }, {
           "type": "discogs",
-          "url": "https://www.discogs.com/release/20398474-NAC-Tramp"            
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/20398474-NAC-Tramp"
         }, {
           "type": "musicbrainz",
-          "url": "https://musicbrainz.org/release/0c82ec60-852a-4c23-bc7b-2a4377f82702"            
+          "name": "Musicbrainz",
+          "url": "https://musicbrainz.org/release/0c82ec60-852a-4c23-bc7b-2a4377f82702"
         }
       ],
       "tracks": [
         {
-          "title": "Tramp",
+          "name": "Tramp",
           "duration": "6:43",
           "composer": "Arthur Beaulieu, Pierre Toïgo",
           "author": "David Béché"
         }
       ]
     }, {
-      "title": "Nature Humaine Origins",
+      "name": "Nature Humaine Origins",
       "artist": "NAC",
-      "cover": "Nature.webp",
-      "audio": "NatureExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Nature.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/NatureExtract.mp3"
+      },
       "date": "2022-03-03",
       "duration": "8:14",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": true,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/1opR5BwZcZDSMZIsILnBSJ"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/nature-humaine-origins-feat-karine-fernel-single/1616262749"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B09WK1KWZ2"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/306197817"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=aZJlt92yi1o&list=PLp5D05IpZHwJ3H5UscRcUlvZptZc3p1lM"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/nature-humaine-origins-single"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": ""            
+          "name": "Tidal",
+          "url": ""
         }, {
           "type": "genius",
-          "url": "https://genius.com/albums/Nac-fra/Nature-humaine-origins"            
+          "name": "Genius",
+          "url": "https://genius.com/albums/Nac-fra/Nature-humaine-origins"
         }, {
           "type": "discogs",
-          "url": "https://www.discogs.com/release/22272463-NAC-Nature-Humaine-Origins"            
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/22272463-NAC-Nature-Humaine-Origins"
         }, {
           "type": "musicbrainz",
-          "url": "https://musicbrainz.org/release/f0179cd4-570c-48c1-8ae2-2b9b5ee5f7de"            
+          "name": "Musicbrainz",
+          "url": "https://musicbrainz.org/release/f0179cd4-570c-48c1-8ae2-2b9b5ee5f7de"
         }
       ],
       "tracks": [
         {
-          "title": "La Nature Humaine (feat. Karine Fernel)",
+          "name": "La Nature Humaine (feat. Karine Fernel)",
           "duration": "8:14",
           "composer": "Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet"
         }
       ]
     }, {
-      "title": "NAC Featuring Tay",
+      "name": "NAC Featuring Tay",
       "artist": "NAC",
-      "cover": "Tay.webp",
-      "audio": "TayExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Tay.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/TayExtract.mp3"
+      },
       "date": "2022-02-27",
       "duration": "7:53",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": true,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/0qOPXOZkCebos2KEH4zNCQ"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/nac-tay-feat-tay-single/1617782182"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B09X7HXK8D"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/308824687"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=aZJlt92yi1o&list=PLp5D05IpZHwJ3H5UscRcUlvZptZc3p1lM"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/nac-featuring-tay-single"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": "https://tidal.com/album/223768989"            
+          "name": "Tidal",
+          "url": "https://tidal.com/album/223768989"
         }, {
           "type": "genius",
-          "url": ""            
+          "name": "Genius",
+          "url": ""
         }, {
           "type": "discogs",
-          "url": "https://www.discogs.com/release/22262149-NAC-NAC-Featuring-Tay"            
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/22262149-NAC-NAC-Featuring-Tay"
         }, {
           "type": "musicbrainz",
-          "url": "https://musicbrainz.org/release/8178f8e1-7ada-4b42-8c79-4b6cde029ab3"            
+          "name": "Musicbrainz",
+          "url": "https://musicbrainz.org/release/8178f8e1-7ada-4b42-8c79-4b6cde029ab3"
         }
       ],
       "tracks": [
         {
-          "title": "NAC Featuring Tay",
+          "name": "NAC Featuring Tay",
           "duration": "8:14",
           "composer": "Lionel Baudet, Pierre Toïgo",
           "author": "Armand Guyot, Photjanee On-Kham"
         }
       ]
     }, {
-      "title": "NAC",
+      "name": "NAC",
       "artist": "NAC",
-      "cover": "NAC.webp",
-      "audio": "NACExtract.mp3",
+      "cover": {
+        "credit": "Victoria Shope",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/NAC.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/NACExtract.mp3"
+      },
       "date": "2022-04-04",
       "duration": "53:03",
       "label": "Messe Basse Production",
-      "labelLink": "https://messe-basse-production.com/",
+      "labelUrl": "https://messe-basse-production.com/",
       "showOnMainPage": true,
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/0DBcFyKpuSgAmXAIraCRk9"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/album/nac/1617782356"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B09X7FJCBC"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/308824697"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=aMyY7_0tz0Q&list=PLp5D05IpZHwLrnqhGJD0icnO2esXeVPU2"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://nacband.bandcamp.com/album/nac"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
-          "url": "https://tidal.com/album/223768968"            
+          "name": "Tidal",
+          "url": "https://tidal.com/album/223768968"
         }, {
           "type": "genius",
-          "url": "https://genius.com/albums/Nac-fra/Nac"            
+          "name": "Genius",
+          "url": "https://genius.com/albums/Nac-fra/Nac"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/22707005-NAC-NAC"
         }, {
           "type": "musicbrainz",
-          "url": "https://musicbrainz.org/release/d27428af-a90a-486a-8137-6ab9a4deae43"            
+          "name": "Musicbrainz",
+          "url": "https://musicbrainz.org/release/d27428af-a90a-486a-8137-6ab9a4deae43"
         }
       ],
       "tracks": [
         {
-          "title": "Oil Mechanic Life",
+          "name": "Oil Mechanic Life",
           "duration": "3:59",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "C'Est Beau La Vie",
+          "name": "C'Est Beau La Vie",
           "duration": "5:11",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "Badminton Man",
+          "name": "Badminton Man",
           "duration": "6:51",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "Malibu",
+          "name": "Malibu",
           "duration": "5:16",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "La Chaise",
+          "name": "La Chaise",
           "duration": "3:39",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "Fragment D'Amertume",
+          "name": "Fragment D'Amertume",
           "duration": "6:04",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "Le Jour Des Monstres",
+          "name": "Le Jour Des Monstres",
           "duration": "4:58",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "Indigo",
+          "name": "Indigo",
           "duration": "4:03",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "La Bande D4",
+          "name": "La Bande D4",
           "duration": "6:53",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
         },
         {
-          "title": "Le Blues du Mille Pattes Jaune Et Bleu",
+          "name": "Le Blues du Mille Pattes Jaune Et Bleu",
           "duration": "6:09",
           "composer": "Christophe Boulogne, Lionel Baudet, Pierre Toïgo",
           "author": "Lionel Baudet, Pierre Toïgo"
@@ -657,17 +935,44 @@
   "medias": [
     {
       "type": "iframe",
-      "title": "NAC – Dystopie Live (Concert Complet)",
-      "link": "https://tube.mycozy.space/videos/embed/5a713c21-3093-457f-be5a-1951ea6c4ab0"
+      "name": "NAC – Dystopie Live (Concert Complet)",
+      "url": "https://tube.mycozy.space/videos/embed/5a713c21-3093-457f-be5a-1951ea6c4ab0"
     }, {
       "type": "image",
-      "link": "./assets/img/artists/sample1.webp"
+      "image": {
+        "credit": "Guillaume Crantz",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/sample1.webp"
+            }
+          }
+        }
+      }
     }, {
       "type": "image",
-      "link": "./assets/img/artists/sample2.webp"
+      "image": {
+        "credit": "Raphaël Beekmann",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/sample2.webp"
+            }
+          }
+        }
+      }
     }, {
       "type": "image",
-      "link": "./assets/img/artists/sample3.webp"
+      "image": {
+        "credit": "Raphaël Beekmann",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/sample3.webp"
+            }
+          }
+        }
+      }
     }
   ],
   "links": [
@@ -677,7 +982,7 @@
       "url": "https://open.spotify.com/artist/71YUgouAzYQ9NYerniOasC/"
     }, {
       "type": "apple",
-      "name": "Apple Music",        
+      "name": "Apple Music",
       "url": "https://music.apple.com/artist/nac/1588180391"
     }, {
       "type": "deezer",

@@ -3,9 +3,13 @@
     "leadvocals": "Hauptgesang",
     "backvocals": "Chöre",
     "guitar": "Gitarre",
+    "saxophone": "Saxophon",
+    "trumpet": "Trompete",
+    "trombone": "Posaune",
     "keyboard": "Tastatur",
     "bass": "Niedrig",
     "doublebass": "Bass",
+    "percussion": "Schlagzeug",
     "drums": "Batterie"
   },
   "eventsLink": "Erleben Sie uns live",
@@ -28,10 +32,11 @@
   "since": "seit",
   "close": "Schließen",
   "lang": {
-    "en": "🇬🇧 Englisch",
-    "fr": "🇫🇷 Französisch",
-    "es": "🇪🇸 Spanische",
     "de": "🇩🇪 Deutsch",
-    "it": "🇮🇹 Italienisch"
+    "en": "🇬🇧 Englisch",
+    "es": "🇪🇸 Spanische",
+    "fr": "🇫🇷 Französisch",
+    "it": "🇮🇹 Italienisch",
+    "pt": "🇵🇹 Portugiesisch"
   }
 }
